@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SEO Analyzer Tool</title>
+
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- DARK MODE TOGGLE -->
+  <div class="theme-toggle">
+    <i class="fa-solid fa-moon"></i>
+    <label class="switch">
+      <input type="checkbox" id="darkToggle">
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-content">
+      <div>
+        <h1>SEO Analyzer Tool</h1>
+        <p>Analyze SEO health, ranking, and best practices</p>
+      </div>
+<!-- <img 
+  src="https://images.unsplash.com/photo-1559027615-cdcb3cda1f34?auto=format&fit=crop&w=900&q=80"
+  alt="SEO Illustration"
+  class="hero-img">
+>--> 
+
+
+    </div>
+  </header>
+
+  <!-- INFO CARDS -->
+  <section class="info-cards">
+    <div class="info-card">
+      <i class="fa-solid fa-chart-line"></i>
+      <h4>SEO Score</h4>
+      <p>Evaluates on-page SEO factors and performance</p>
+    </div>
+
+    <div class="info-card">
+      <i class="fa-solid fa-shield-halved"></i>
+      <h4>Security Check</h4>
+      <p>HTTPS, charset, and security headers analysis</p>
+    </div>
+
+    <div class="info-card">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <h4>Search Visibility</h4>
+      <p>Meta tags, content quality, and structure</p>
+    </div>
+  </section>
+
+  <!-- SEARCH -->
+  <section class="search-card">
+    <i class="fa-solid fa-globe"></i>
+    <input id="urlInput" placeholder="https://example.com" />
+    <button id="analyzeBtn">Analyze</button>
+  </section>
+
+  <div id="loading" class="hidden">Analyzing website...</div>
+
+  <!-- RESULTS -->
+  <section id="resultSection" class="hidden">
+
+    <div class="score-card">
+      <h3>Overall SEO Score</h3>
+      <div id="scoreValue" class="score">0</div>
+      <div class="progress">
+        <div id="scoreBar"></div>
+      </div>
+    </div>
+
+    <div class="metrics-grid">
+      <div class="metric good">
+        <p>SEO Health</p>
+        <span id="healthScore">0%</span>
+      </div>
+      <div class="metric warning">
+        <p>Content Quality</p>
+        <span id="contentScore">0%</span>
+      </div>
+      <div class="metric info">
+        <p>Security</p>
+        <span id="securityScore">0%</span>
+      </div>
+    </div>
+
+    <div class="report-grid">
+      <div class="report-card error">
+        <h4><i class="fa-solid fa-circle-xmark"></i> Errors</h4>
+        <ul id="errorList"></ul>
+      </div>
+
+      <div class="report-card warning">
+        <h4><i class="fa-solid fa-triangle-exclamation"></i> Warnings</h4>
+        <ul id="warningList"></ul>
+      </div>
+
+      <div class="report-card success">
+        <h4><i class="fa-solid fa-circle-check"></i> Passed</h4>
+        <ul id="successList"></ul>
+      </div>
+    </div>
+
+  </section>
+
+  <script src="main.js"></script>
+  <script src="theme.js"></script>
+</body>
+</html>
